@@ -58,7 +58,7 @@ public class HostService {
 	@Transactional(readOnly = true)
 	public HostResponse getById(Long id) {
 		Host host = repository.findById(id)
-				.orElseThrow(() -> new ResourceNotFoundException("Book not found with id " + id));
+				.orElseThrow(() -> new ResourceNotFoundException("Host not found with id " + id));
 		return mapper.toResponse(host);
 	}
 
@@ -66,7 +66,7 @@ public class HostService {
 	public HostResponse update(Long id, HostRequest request) {
 
 		Host host = repository.findById(id)
-				.orElseThrow(() -> new ResourceNotFoundException("Book not found with id " + id));
+				.orElseThrow(() -> new ResourceNotFoundException("Host not found with id " + id));
 		validateRules(request);
 
 		boolean addressChanged = !host.getAddress().equals(request.getAddress());
@@ -83,7 +83,7 @@ public class HostService {
 	// method delete
 	public void delete(Long id) {
 		if (!repository.existsById(id)) {
-			throw new ResourceNotFoundException("Book not found with id " + id);
+			throw new ResourceNotFoundException("Host not found with id " + id);
 		}
 		repository.deleteById(id);
 	}
