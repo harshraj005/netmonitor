@@ -43,7 +43,7 @@ public class HostService {
 		mapper.applyRequest(host, request);
 		Host saved = repository.save(host);
 
-		return mapper.toResponse(host);
+		return mapper.toResponse(saved);
 
 	}
 
