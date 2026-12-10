@@ -2,7 +2,6 @@ package com.minor.netmonitor.service;
 
 import java.util.List;
 
-import org.hibernate.mapping.Map;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
