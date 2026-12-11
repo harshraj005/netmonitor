@@ -13,7 +13,7 @@ import org.springframework.web.bind.annotation.RestControllerAdvice;
 import com.minor.netmonitor.dto.ErrorResponse;
 
 @RestControllerAdvice
-public class GlobalExceptionHandeler {
+public class GlobalExceptionHandler {
 
 	// 404
 	@ExceptionHandler(ResourceNotFoundException.class)
